@@ -37,16 +37,16 @@ const board stores the JSXGraph board.
 ### calctracker
 ### componentArray
 this array stores every component. Components are added to this in the createandstorecomponent function
-* componentidmap
+### componentidmap
 Type: Map. key: the componentID value: the component
-* currentresult
-* interval
-* plotmap
-* reactionArray
-* reactionidmap
-* runcounter
-* steps
-* tf
+### currentresult
+### interval
+### plotmap
+### reactionArray
+### reactionidmap
+### runcounter
+### steps
+### tf
 
 # Batch.js
 
