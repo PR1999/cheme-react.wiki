@@ -14,7 +14,7 @@
 * newreactionDiv
 * righthandside
 
-#Other
+# Other
 * board
 * calctracker
 * componentArray
