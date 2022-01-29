@@ -1,12 +1,12 @@
-#Dynamics.js
+# Dynamics.js
 
 This file contains code responsible for the math and keeping track of all the components and reactions, and adding and deleting those. 
 It also creates the board. 
-# Classes
+## Classes
 * Component
 * Reaction
 
-# Functions
+## Functions
 * addPlot
 * componentdiv
 * createandstorecomponent
@@ -18,7 +18,7 @@ It also creates the board.
 * newreactionDiv
 * righthandside
 
-# Other
+## Other
 * board
 * calctracker
 * componentArray
