@@ -32,3 +32,7 @@ It also creates the board.
 * steps
 * tf
 
+# Batch.js
+
+This file sets up some default components and reactions, 
+
