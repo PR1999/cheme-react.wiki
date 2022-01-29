@@ -28,9 +28,9 @@ It also creates the board.
 ### getRandomInt
 `function getRandomInt(min, max)`
  The maximum is exclusive and the minimum is inclusive.
-* newreactionDiv
+### newreactionDiv
 ### righthandside
-function righthandside(t, cx)
+`function righthandside(t, cx)`
 this is the function solved in the dynode function. t is the independent variable, cx an array of the same dimensions as the component array. 
 For each component in componentarray it sets the component.cx to the cx from the array in the args, then calls the rxsum functions for that component. After that each components updated cx is stored in a new array and returned. 
 
