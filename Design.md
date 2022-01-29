@@ -27,7 +27,7 @@ It also creates the board.
 ### dynode
 `function dynode(components, interval, steps)`
 This function takes an array of components. a time interval, and a number for the amount of datapoints to calculate in that interval. 
-It returns the one dimensional array time, all the x values. the second thing it returns is the array results, the y values in the form [[ca, ...],[cb, ]]. It increments the value of the runcounter when it runs. 
+It returns the one dimensional array time, all the x values. the second thing it returns is the array results, the y values in the form `[[ca, ...],[cb, ]]`. It increments the value of the runcounter when it runs. 
 
 It gets the initial values from the components.cx0.Y(), the position of the glider. 
 It then calls JSX graph rk4 solver. `let data = JXG.Math.Numerics.rungeKutta('rk4', cx0, interval, steps, righthandside);`
