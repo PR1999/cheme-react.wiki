@@ -6,6 +6,24 @@ It also creates the board.
 * Component
 * Reaction
 
+###Component
+####constructor
+####methods
+* rxsum
+* getcx0
+* setcx0
+
+####properties
+* componentLocation
+* componentName
+* color
+* cx0
+* rx
+* rxreactionids
+* id
+* cx
+
+
 ## Functions
 * addPlot
 * componentdiv
