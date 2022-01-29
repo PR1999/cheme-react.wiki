@@ -6,14 +6,14 @@ It also creates the board.
 * Component
 * Reaction
 
-###Component
-####constructor
-####methods
+### Component
+#### constructor
+#### methods
 * rxsum
 * getcx0
 * setcx0
 
-####properties
+#### properties
 * componentLocation
 * componentName
 * color
