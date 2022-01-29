@@ -18,12 +18,12 @@ It also creates the board.
 * newreactionDiv
 * righthandside
 
-* addPlot
-* componentdiv
-* createandstorecomponent
-* createreaction
-* deletecomponent
-* deletereaction
+### addPlot
+### componentdiv
+### createandstorecomponent
+### createreaction
+### deletecomponent
+### deletereaction
 ### dynode
 `function dynode(components, interval, steps)`
 This function takes an array of components. a time interval, and a number for the amount of datapoints to calculate in that interval. 
